@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    border: 2px solid red;
+    margin: 0px 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.logo h3 {
+    font-size: 40px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links li {
+    list-style-type: none;
+}
+
+.links li a {
+    text-decoration: none;
+    margin: 0px 20px;
+    font-size: 23px;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 450;
+}
+
+.links li a:hover {
+    color: rgb(47, 241, 47);
+}
+
+.nav-btn {
+    padding: 10px 40px;
+    border-radius: 20px 20px;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    background-color: rgb(47, 241, 47);
+    border: 2px solid rgb(47, 241, 47);
+}
+
+.nav-btn:hover {
+    background-color: rgb(127, 202, 127);
+    border: rgb(127, 202, 127);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h5 {
+  color: rgb(10, 120, 30);
+  font-weight: 700;
+}
+
+.h1-text {
+  font-size: 45px;
+  line-height: 1.2em;
+  margin: 10px 0 20px;
+}
+
+.p-text {
+  color: rgb(91, 91, 91);
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.btn1,
+.btn2 {
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn1 {
+  background-color: rgb(20, 190, 46);
+  border: none;
+}
+
+.btn1:hover {
+  background-color: rgb(10, 120, 30);
+  color: white;
+}
+
+.btn2 {
+  background-color: transparent;
+  border: 2px solid black;
+}
+
+.btn2:hover {
+  background-color: black;
+  color: white;
+}
+
+.star {
+  display: flex;
+  align-items: center;
+  background-color: rgb(255, 238, 238);
+  border-radius: 30px;
+  padding: 8px 20px;
+  margin-top: 25px;
+}
+
+.star-i {
+  margin-right: 10px;
+}
+
+.fa-i {
+  color: rgb(255, 215, 0);
+  margin-right: 4px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 0% 60%, 10% 20%);
+    transition: all cubic-bezier(0.075, 0.82, 0.165, 1) 6s;
+}
